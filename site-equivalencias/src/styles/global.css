@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    /* Figma: Equivalências · Primitivos */
+    --color-azul-100: #EAF2FC;
+    --color-azul-200: #CDDEF2;
+    --color-azul-500: #4E78A5;
+    --color-azul-800: #1D436F;
+    --color-azul-900: #16365B;
+
+    --color-neutro-50: #F5F8FC;
+    --color-neutro-200: #DBE4EF;
+    --color-neutro-400: #899BB0;
+    --color-neutro-700: #506179;
+    --color-neutro-950: #14243A;
+    --color-branco: #FFFFFF;
+
+    --color-ambar-100: #FFF1D9;
+    --color-ambar-500: #AA631C;
+    --color-ambar-900: #713C08;
+
+    --color-violeta-100: #F0EAF9;
+    --color-violeta-900: #4D3273;
+
+    /* Figma: Equivalências · Semânticos */
+    --color-surface-page: var(--color-neutro-50);
+    --color-surface-panel: var(--color-branco);
+    --color-surface-selected: var(--color-azul-100);
+
+    --color-brand-action: var(--color-azul-800);
+    --color-brand-hover: var(--color-azul-900);
+    --color-brand-detail: var(--color-azul-500);
+
+    --color-text-primary: var(--color-neutro-950);
+    --color-text-secondary: var(--color-neutro-700);
+    --color-text-on-brand: var(--color-branco);
+
+    --color-border-subtle: var(--color-neutro-200);
+    --color-border-control: var(--color-neutro-400);
+    --color-border-focus: var(--color-azul-800);
+    --color-border-selection: var(--color-azul-200);
+
+    --color-warning-surface: var(--color-ambar-100);
+    --color-warning-text: var(--color-ambar-900);
+    --color-warning-border: var(--color-ambar-500);
+
+    --color-calendar-alternative-surface: var(--color-violeta-100);
+    --color-calendar-alternative-text: var(--color-violeta-900);
+}
