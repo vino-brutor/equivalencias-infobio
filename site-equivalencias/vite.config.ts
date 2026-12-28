@@ -10,6 +10,9 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    babel({ presets: [reactCompilerPreset()] })
+    babel({
+      presets: [reactCompilerPreset()],
+      exclude: [/[\\/]node_modules[\\/]/, /[\\/]src[\\/]data[\\/]/],
+    })
   ],
 })

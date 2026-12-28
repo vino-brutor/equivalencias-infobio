@@ -1,0 +1,28 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 56px;
+    font-weight: 600;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.link {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+}
+
+.linkSelected {
+    color: var(--color-brand-action);
+}
+
+.header > p {
+    color: var(--color-text-primary);
+    font-size: 18px;
+}

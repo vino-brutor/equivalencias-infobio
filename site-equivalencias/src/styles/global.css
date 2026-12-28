@@ -54,3 +54,11 @@
     --color-calendar-alternative-surface: var(--color-violeta-100);
     --color-calendar-alternative-text: var(--color-violeta-900);
 }
+
+body {
+    background-color: var(--color-surface-panel);
+}
+
+a {
+    text-decoration: none;
+}
