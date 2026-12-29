@@ -1,7 +1,9 @@
+import Hero from "../components/Home/Hero/Hero";
+
 function Home() {
     return (
         <main>
-            <h1>Consultar equivalências</h1>
+            <Hero></Hero>        
         </main>
     );
 }

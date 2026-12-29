@@ -14,12 +14,50 @@
 }
 
 .link {
+    position: relative;
     color: var(--color-text-secondary);
     font-size: 14px;
+    transition: color 0.15s ease;
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-brand-detail);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s ease, background-color 0.15s ease;
+}
+
+.link:hover {
+    color: var(--color-brand-hover);
+}
+
+.link:hover::after {
+    transform: scaleX(1);
+}
+
+.link:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 4px;
+    border-radius: 4px;
 }
 
 .linkSelected {
     color: var(--color-brand-action);
+    font-weight: bold;
+}
+
+.linkSelected::after {
+    background-color: var(--color-brand-action);
+}
+
+.linkSelected:hover::after {
+    background-color: var(--color-brand-hover);
 }
 
 .header > p {

@@ -59,6 +59,36 @@ body {
     background-color: var(--color-surface-panel);
 }
 
+main {
+    padding: 56px 100px;
+}
+
 a {
     text-decoration: none;
+    color: inherit;
+    transition: color 0.15s ease;
+}
+
+a:hover {
+    color: var(--color-brand-hover);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+input {
+    transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:hover {
+    border-color: var(--color-brand-detail);
+    background-color: var(--color-surface-page);
+}
+
+input:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 2px;
 }

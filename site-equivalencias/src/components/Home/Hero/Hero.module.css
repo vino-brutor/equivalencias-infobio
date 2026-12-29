@@ -1,0 +1,75 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.title {
+    font-size: 52px;
+    font-weight: bold;
+    color: var(--color-text-primary);
+}
+
+.subtitle {
+    color: var(--color-text-secondary);
+    width: 548px;
+}
+
+.inputs, .form {
+    display: flex;
+    gap: 8px;
+}
+
+.form {
+    flex-direction: column;
+}
+
+.form > label {
+    color: var(--color-brand-action);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.inputs > input   {
+    background-color: transparent;
+    border-radius: 8px;
+    border: 1px solid var(--color-border-control);
+    padding: 11px 16px;
+    width: 572px;
+    height: 48px;
+    color: var(--color-text-primary);
+    transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.inputs > input:hover {
+    border-color: var(--color-brand-detail);
+    background-color: var(--color-surface-page);
+}
+
+.inputs > input:focus-visible {
+    outline: none;
+    border-color: var(--color-border-focus);
+    background-color: var(--color-surface-panel);
+    box-shadow: 0 0 0 3px var(--color-border-selection);
+}
+
+.inputs > button{
+    padding: 12px 26px;
+    background-color: var(--color-brand-action);
+    color: var(--color-text-on-brand);
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.inputs > button:hover {
+    background-color: var(--color-brand-hover);
+}
+
+.inputs > button:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 2px;
+}

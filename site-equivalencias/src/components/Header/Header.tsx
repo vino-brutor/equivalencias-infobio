@@ -6,14 +6,14 @@ function Header() {
         isActive ? `${style.link} ${style.linkSelected}` : style.link;
 
     return (
-        <nav className={style.header}>            
+        <header className={style.header}>            
             <p>Equivalências InfoBio</p>
             
-            <div className={style.links}>
+            <nav aria-label="Navegação principal" className={style.links}>
                 <NavLink to="/" end className={getLinkClass}>Consultar equivalências</NavLink>
                 <NavLink to="/grade" className={getLinkClass}>Minha grade</NavLink>
-            </div>
-        </nav>
+            </nav>
+        </header>
     );
 }
 
