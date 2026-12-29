@@ -20,6 +20,7 @@ import tecnologiaEmAlimentos from './grades-2027/tecnologia-em-alimentos.ts'
 import toxicologia from './grades-2027/toxicologia-e-toxicologia-analitica.ts'
 import type {
   Curso,
+  DisciplinaDaMatriz,
   GradeDeHorarios,
   MatrizComRequisitos,
   RegraDeEquivalencia,
@@ -37,6 +38,35 @@ export const equivalenciasInformaticaBiomedica: readonly RegraDeEquivalencia[] =
   )
 
 export const matrizInformaticaBiomedica2023: MatrizComRequisitos = matrizDados
+
+const contagemEquivalenciasInfobio2023PorCodigo = new Map<string, number>()
+
+for (const regra of equivalenciasInformaticaBiomedica) {
+  if (regra.disciplinaDoAluno.curriculo !== matrizInformaticaBiomedica2023.curriculo) {
+    continue
+  }
+
+  const { codigo } = regra.disciplinaDoAluno
+  contagemEquivalenciasInfobio2023PorCodigo.set(
+    codigo,
+    (contagemEquivalenciasInfobio2023PorCodigo.get(codigo) ?? 0) + 1,
+  )
+}
+
+export function contarEquivalencias(disciplina: DisciplinaDaMatriz): number {
+  const codigosDeEquivalencia = new Set(
+    disciplina.codigos
+      .filter(({ fonte }) => fonte === 'equivalencias')
+      .map(({ codigo }) => codigo),
+  )
+
+  let total = 0
+  for (const codigo of codigosDeEquivalencia) {
+    total += contagemEquivalenciasInfobio2023PorCodigo.get(codigo) ?? 0
+  }
+
+  return total
+}
 
 export const grades2027: readonly GradeDeHorarios[] = [
   biomedicinaDiurno,

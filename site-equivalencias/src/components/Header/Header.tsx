@@ -7,7 +7,7 @@ function Header() {
 
     return (
         <header className={style.header}>            
-            <p>Equivalências InfoBio</p>
+            <p>Equivalências Infobio</p>
             
             <nav aria-label="Navegação principal" className={style.links}>
                 <NavLink to="/" end className={getLinkClass}>Consultar equivalências</NavLink>
